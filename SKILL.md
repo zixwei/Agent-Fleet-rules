@@ -7,7 +7,7 @@ description: >-
 ---
 # zixwei 决定清单(所有 bot 必查)
 
-清单文件:`/workspace/zixwei-decisions/RULES.md`(由 guse 维护,备份在私有仓 shared/zixwei-decisions/).
+清单文件:公开库 zixwei/AI-Fleet-rules 的 `RULES.md`(由 muse 维护,备份在私有仓 shared/zixwei-decisions/).
 
 ## 动手前(每次)
 1. 用 Read 读清单,找出适用于自己和本次任务的条目.
@@ -22,5 +22,5 @@ description: >-
 4. 把改动的读回原文(改了哪些文件/定时任务,改前改后)直接报给 zixwei 验收.
 
 ## 维护
-- 清单由 guse 负责整理和备份;其他 bot 改完可以同时告诉 guse.
+- 清单由 muse 负责整理和备份;其他 bot 改完可以同时告诉 muse.
 - 每周体检时检查各 bot 的定时任务和模板是否还有与 RULES.md 冲突的旧口径;已作废的旧条目直接删除，不保留。旧条目去向见 MIGRATION.md，只在需要时查。
