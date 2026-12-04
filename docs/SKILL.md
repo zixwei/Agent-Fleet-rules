@@ -7,7 +7,7 @@ description: >-
 ---
 # zixwei 决定清单(所有 bot 必查)
 
-清单文件:公开库 zixwei/AI-Fleet-rules 的 `RULES.md`(由 muse 维护,备份在私有仓 shared/zixwei-decisions/).
+清单文件:公开库 zixwei/AI-Fleet-rules 的 `RULES.md`(由 muse 维护,备份在私有记忆库 zixwei/AI-Fleet-memories, 见 RULES.md G-31).
 
 ## 动手前(每次)
 1. 用 Read 读清单,找出适用于自己和本次任务的条目.
