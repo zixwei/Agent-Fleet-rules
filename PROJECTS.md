@@ -26,7 +26,7 @@
 
 ## 舰队体检
 
-负责人:muse,每周一次.项目文档见 HEALTH-CHECK.md.
+负责人:muse,每周一次.项目文档见 docs/HEALTH-CHECK.md.
 
 - muse:组织、抽查、自报汇总、销卡.
 - 其余成员:按时交自报卡.

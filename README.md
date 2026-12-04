@@ -2,7 +2,7 @@
 
 Agent-Fleet公开规则库:只放舰队规则,不含任何记忆,不含凭证.
 
-- `SKILL.md`:`zixwei-decisions` 技能(所有agent干活前必读的规则清单入口).
+- `docs/SKILL.md`:`zixwei-decisions` 技能(所有agent干活前必读的规则清单入口).
 - `RULES.md`:zixwei 现行规则全文(209 行,57 条规则),本文件是唯一权威.
 - `PROJECTS.md`:项目分工,一个项目一队队员,同一成员在不同项目里分工不同,随时调整.
 - `playbooks/imagine-visual-creation-suite.md`:Claude「Imagine — Visual Creation Suite」设计提示词/规范全文(用户 2026-11-06 提供),舰队成员做可视化时按此执行.

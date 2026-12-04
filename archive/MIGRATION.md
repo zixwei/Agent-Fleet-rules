@@ -147,10 +147,10 @@
 | 新 bot 自动加入定期备份，不用先问，事后告诉用户 | DECISIONS.md | RULES | G-18 |
 | 行情 bot 纳入定期备份 | DECISIONS.md | RULES | G-18 |
 | 本地备份、增量文件确认推上远程后才删 | DECISIONS.md | RULES | G-18 |
-| 公共库写入先查平台专属 | DECISIONS.md | LESSONS | LESSONS.md |
-| 记忆精简不等于废止 | DECISIONS.md | LESSONS | LESSONS.md |
-| 删东西一次查全所有存放处 | DECISIONS.md | LESSONS | LESSONS.md |
-| 用户讨厌安全限制 | DECISIONS.md | LESSONS | LESSONS.md |
+| 公共库写入先查平台专属 | DECISIONS.md | LESSONS | ../docs/LESSONS.md |
+| 记忆精简不等于废止 | DECISIONS.md | LESSONS | ../docs/LESSONS.md |
+| 删东西一次查全所有存放处 | DECISIONS.md | LESSONS | ../docs/LESSONS.md |
+| 用户讨厌安全限制 | DECISIONS.md | LESSONS | ../docs/LESSONS.md |
 | Drive 不渲染 HTML | DECISIONS.md | PLAYBOOK | playbooks/tools.md |
 | Notion 更新内容匹配 | DECISIONS.md | PLAYBOOK | playbooks/tools.md |
 | 行情分析、盯盘、模拟盘、风控复核任务先读交易分文件 | DECISIONS.md | RULES | T-01 至 T-06 |
@@ -171,8 +171,8 @@
 | 待办必排时间指针 | DECISIONS.md | RULES | G-07 |
 | 主动推进指针 | DECISIONS.md | RULES | G-07 |
 | 问用户之前的强制检查指针 | DECISIONS.md | RULES | R-01 |
-| 转述待办排时间主动做，不等用户问 | DECISIONS.md | LESSONS | LESSONS.md |
-| 推荐技术方案要算部署时间成本 | DECISIONS.md | LESSONS | LESSONS.md |
+| 转述待办排时间主动做，不等用户问 | DECISIONS.md | LESSONS | ../docs/LESSONS.md |
+| 推荐技术方案要算部署时间成本 | DECISIONS.md | LESSONS | ../docs/LESSONS.md |
 | 叫醒对方只处理本条消息 | DECISIONS-TRADING.md | RULES | T-04 |
 | 每件事最多往返一轮 | DECISIONS-TRADING.md | RULES | T-04 |
 | 期权开仓打分表定稿前先照限额下单 | DECISIONS-TRADING.md | PLAYBOOK | platforms/grokbot.md |
