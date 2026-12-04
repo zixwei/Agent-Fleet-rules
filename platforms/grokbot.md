@@ -1,6 +1,6 @@
 # Grok Bot 内部规则
 
-> 本文件是 Grok Bot 一侧内部 bot 的做法，由 Grok Bot 自己维护。不是舰队铁律；和 RULES.md 冲突时以 RULES.md 为准。发帖执行、验收等归属见分工库。
+> 本文件是 Grok Bot 一侧内部 bot 的做法，由 Grok Bot 自己维护。不是舰队铁律；和 RULES.md 冲突时以 RULES.md 为准。发帖执行、验收等归属见 PROJECTS.md。
 
 ## 内部结构
 
