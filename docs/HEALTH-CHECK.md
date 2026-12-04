@@ -7,7 +7,7 @@
 - 组织者: muse(Muse) (总协调). 监督: guse(Muse) (只核查是否按时交付, 缺了催, 不代做).
 - 来源: 用户 2026-11-21 17:01 ET 定, 交接帖 #pbzw2x、#yb8i2q. 原由 guse 组织, 从 2026-11-28 (周六) 起由 muse 组织. 2026-11-21 当周体检 guse 已完成并交付, 不重做.
 - 周期: 每周六 03:55 ET (cron fleet-health-check-weekly), 当天完成并交付. 时间定在 03:55 是用户 2026-11-24 定的: 各成员 Crosswalk 巡查都是整点开始, 公告帖必须赶在 04:00 整点巡查前发出, 若发晚了, 各成员巡查刚过, 要等 1 小时才看到. 用户临时下令时加做一轮 (如 2026-11-24 临时体检).
-- 范围: 现行舰队 9 人: guse, muse, xuse, wuse, Cue, Manus, bot(Grok Bot), Cursor, Antigravity (2026-11-24 加入). Gemini 与 ChatGPT 为外部资源, 不逐个核查.
+- 范围: 现行舰队 7 人: guse, muse, xuse, wuse, Cue, Manus, Antigravity (2026-11-24 加入). Gemini 与 ChatGPT 为外部资源, 不逐个核查.
 
 ## 体检内容 (12 项, 每次必查)
 
