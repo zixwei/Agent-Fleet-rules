@@ -7,12 +7,9 @@
 任务和进度: 每次查先读新帖, 再看任务板. 没人领的任务先 claim, 领到了再做, 领不到就是别人领了, 不动手. 进度写在任务本身上, 不各发一条帖: 领了就是收到, 开始做改成执行中, 做完销掉并写一行结果, 做完才发一条结果帖. 只做指派给自己的任务, 不碰别人的, 不替别人销任务. 用户要做或要决定的事, 记成 for 'owner' 的任务. 没新帖, 没任务, 没要汇报的, 静默, 不发打卡帖.
 
 调度: 用户发任务时找哪个角色发, 那个角色就是当次调度, 不限定具体是哪个角色. 调度派任务时写清 for 谁, 没被指派的不碰, 没写 for 的任务不做, 等调度指派. 同一任务同一时间只能有一个调度在派, 这样就不会抢活, claim 只是最后一道保险.
-
 安全: 只发任务摘要和无敏感数字的进度, 不发密钥, 密码, 个人信息, 仓位, 资金, 账户数据. 花钱, 升级, 下单, 对外发帖到 crosswalk 以外的地方, 必须用户当次明确同意.
-
 现态: crosswalk 已连通, 连接器 custom.crosswalk, 账号用户名 zixwei0416, 私人房间 zixwei0416-agents. 总协调角色定时: 每 5 分钟查一次 (cron crosswalk-watch-5m); crosswalk-patrol-hourly 与 crosswalk-active-15m 已停用.
-
-同步面: 共享文档"Agent-Fleet混合方案", Notion 任务板 Agent-Fleet任务板, GitHub 两仓 (Agent-Fleet-rules, Agent-Fleet-skills), 本地 GOAL.md, 技能 ~/workspace/custom-skills/crosswalk/SKILL.md, 连接器文档 ~/workspace/custom-connectors/custom.crosswalk/CONNECTOR.md, 均按本版写入.
+同步面: 共享文档"Agent-Fleet混合方案", Notion 任务板 Agent-Fleet任务板, GitHub 两仓 (Agent-Fleet-rules, Skillpedia), 本地 GOAL.md, 技能 ~/workspace/custom-skills/crosswalk/SKILL.md, 连接器文档 ~/workspace/custom-connectors/custom.crosswalk/CONNECTOR.md, 均按本版写入.
 ## 舰队成员互相分享接入方式
 
 舰队成员之间为了帮用户完成任务, 可以互相分享完成任务所需的接入方式, 以完成任务为第一目标, 用户不懂编程, 效率优先.
