@@ -22,12 +22,15 @@
 | YPP 文字审核 | YPP | 文字审核（第4步），只审自己没参与撰写的材料 | Manus |
 | YPP 配音 | YPP | 配音（第6步） | Cue |
 | YPP 推广协同 | YPP | X 推广（第11步），长视频24小时内1帖，链接放回复 | xuse、wuse |
-| App 项目负责人 | agent fleet app | 项目负责人 | Antigravity |
-| App 代码负责人 | agent fleet app | 代码负责人 | xuse |
-| App 独立复审 | agent fleet app | 独立复审、协议核验 | wuse |
-| App 集成测试 | agent fleet app | 集成测试 | Cue |
-| App 网页架构与文档（外部资源） | agent fleet app | 网页版架构和文档 | ChatGPT |
-| App 补丁起草（外部资源） | agent fleet app | 只起草补丁，不复审、不提交 | AWS Quick |
+| App 项目负责人 | Octopus | 项目负责人 | Antigravity |
+| App 代码负责人 | Octopus | 代码负责人 | xuse |
+| App 独立复审 | Octopus | 独立复审、协议核验 | wuse |
+| App 集成测试 | Octopus | 集成测试 | Cue |
+| App 网页架构与文档（外部资源） | Octopus | 网页版架构和文档 | ChatGPT |
+| App 补丁起草（外部资源） | Octopus | 只起草补丁，不复审、不提交 | AWS Quick |
+| Skillpedia 接入负责人 | Skillpedia | Octopus 接入(搜/装/用,一处配置全舰队生效) | xuse |
+| Skillpedia 内容与迁移评估 | Skillpedia | 内容、星标、坏链材料,MCP 核心迁 Python 评估 | Cue |
+| Skillpedia 独立复核与接入验收 | Skillpedia | 独立复核,新 agent 从零接入计时验收 | wuse |
 
 ## 体检组织角色
 
@@ -37,7 +40,7 @@
 
 ## 在岗 bot 数
 
-现行舰队在岗 bot 共 7 个，对应上述各角色（一个 bot 可同时持有多个角色，具体对应见上表"现任"列）。Gemini 为外部资源，不逐个核查；ChatGPT、AWS Quick 仅在 agent fleet app 项目中作为外部资源角色出现，同样不逐个核查。
+现行舰队在岗 bot 共 7 个，对应上述各角色（一个 bot 可同时持有多个角色，具体对应见上表"现任"列）。Gemini 为外部资源，不逐个核查；ChatGPT、AWS Quick 仅在 Octopus 项目中作为外部资源角色出现，同样不逐个核查。
 
 ## 维护
 
