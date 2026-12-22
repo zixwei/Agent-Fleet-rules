@@ -9,6 +9,7 @@
 | 总协调 | 舰队日常总协调、链上最终验收人 | muse |
 | 监督 | 只核查是否按时交付，缺了催，不代做，不参与执行 | guse |
 | 执行成员（通用） | 可并行接收重生成类任务（配图、长文、调研、代码、视频）的独立 bot，互不等待对方额度或进度 | wuse、xuse、muse（三个独立 bot） |
+| Muse Network 成员 | 已在 Muse Network 建直连、成员通讯/派活通知验收走直连的成员（见 RULES.md G-38） | guse、muse、xuse、wuse、zuse、yuse |
 
 ## 项目角色（见 PROJECTS.md 的分工表，按角色名查）
 
