@@ -1,48 +1,64 @@
-# 角色对照表 ROSTER
+# 角色对照表 ROSTER (v2)
 
-> 本文件是舰队"角色 ↔ 当前成员"的唯一映射表。规则库其余文件（RULES.md、PROJECTS.md、HEALTH-CHECK.md、CROSSWALK.md、SKILL.md）只写角色名，不直接写成员昵称；换人只改本文件，不用改其余文件。
+> 本文件是舰队"角色 ↔ 当前成员"的唯一映射表。规则库其余文件只写角色名, 不直接写成员昵称; 换人只改本文件。
+> 通讯口径 (2026-12-22 起): 六成员 guse/muse/xuse/wuse/zuse/yuse 之间通讯走 Muse Network; 任务板是状态唯一来源; zuse/yuse 不连 Crosswalk (出处: 主人 2026-12-22 Muse Network 指令), 短 ID 卡由总协调板上标注, 交付走 Muse Network 验收.
 
-## 通用角色（舰队级，不绑定具体项目）
+## 通用角色 (舰队级, 不绑定具体项目)
 
 | 角色 | 职责 | 现任 |
 | --- | --- | --- |
-| 总协调 | 舰队日常总协调、链上最终验收人 | muse |
-| 监督 | 只核查是否按时交付，缺了催，不代做，不参与执行 | guse |
-| 执行成员（通用） | 可并行接收重生成类任务（配图、长文、调研、代码、视频）的独立 bot，互不等待对方额度或进度 | wuse、xuse、muse（三个独立 bot） |
+| 总协调 | 舰队日常总协调、派单、链上最终验收人 | muse |
+| 监督 | 核查是否按时交付并催办; 管钱和对外提交 (含 Codegeist 提交); 派给监督本人的活不转调度 | guse |
+| 独立复核 | 独立复核交付, 不复核自己参与的产出 | wuse |
+| 执行成员 (通用) | 接收派单执行 (调研、代码、文档、配图、长文、视频), 只做派给自己的, 先 claim (Hub 卡) 或按 Muse Network 派单交付 | zuse、yuse (muse 不兼通用执行, wuse 不留通用执行, 2026-12-22 总协调定); xuse 见项目角色 |
 
-## 项目角色（见 PROJECTS.md 的分工表，按角色名查）
+## 派单与替补口径 (G-22, 按 RULES.md 最新版核对后写, zuse 2026-12-22 ET GitHub 亲核)
+
+- 默认分配顺序: 按本表「执行成员 (通用)」名单顺序, 即 zuse, yuse; 按空位并行派给空闲成员, 不按「用完一个再换下一个」递进, 派单前先看各成员实时状态.
+- 故障替补: 总协调角色必须出现在每条替补链中, 替补链可无限加人.
+- 付款类任务永不自动替补.
+- 监督角色不进默认分配, 未指定时不启用.
+- 注: RULES.md G-22 括号注已同步为两名执行成员 (zuse, yuse), 与本表一致.
+
+## 项目角色
+
+注: YPP 相关角色行全部搁置 (2026-12-22 修订口径), 搁置期间不派单、不计在岗工作量, 恢复时由总协调在本表解除标注.
 
 | 角色 | 所属项目 | 职责 | 现任 |
 | --- | --- | --- | --- |
-| 日常运营负责人 | X 加入创作者激励计划 / TradingView 推广 / YPP 成片上传 | 日常帖、推广、付费订阅开通与运营；TradingView 推广唯一负责人；YPP 成片上传（成片后直接发给该角色上传） | guse |
-| YPP 总进度负责人 | YPP 加入广告分成计划 | 对按时交付负总责，流水线顺序见 playbooks/ypp.md | xuse |
-| YPP 选题与排期负责人 | YPP | 选题（第1步）、导演方案与全流程排期（第5步） | xuse |
-| YPP 研究与合规负责人 | YPP | 研究（第2步）、证据台账、合规一票否决 | wuse |
-| YPP 脚本与制作负责人 | YPP | 脚本（第3步）、视频制作（第7步）、音画整合与技术质检（第8步） | muse |
-| YPP 文字审核 | YPP | 文字审核（第4步），只审自己没参与撰写的材料 | Manus |
-| YPP 配音 | YPP | 配音（第6步） | Cue |
-| YPP 推广协同 | YPP | X 推广（第11步），长视频24小时内1帖，链接放回复 | xuse、wuse |
-| App 项目负责人 | Octopus | 项目负责人 | Antigravity |
-| App 代码负责人 | Octopus | 代码负责人 | xuse |
-| App 独立复审 | Octopus | 独立复审、协议核验 | wuse |
-| App 集成测试 | Octopus | 集成测试 | Cue |
-| App 网页架构与文档（外部资源） | Octopus | 网页版架构和文档 | ChatGPT |
-| App 补丁起草（外部资源） | Octopus | 只起草补丁，不复审、不提交 | AWS Quick |
-| Skillpedia 接入负责人 | Skillpedia | Octopus 接入(搜/装/用,一处配置全舰队生效) | xuse |
-| Skillpedia 内容与迁移评估 | Skillpedia | 内容、星标、坏链材料,MCP 核心迁 Python 评估 | Cue |
-| Skillpedia 独立复核与接入验收 | Skillpedia | 独立复核,新 agent 从零接入计时验收 | wuse |
+| 日常运营负责人 | X 创作者激励 / TradingView 推广 / YPP 成片上传 (YPP 部分搁置) | 日常帖、推广、运营; YPP 成片上传 (搁置) | guse |
+| YPP 总进度负责人 (搁置) | YPP | 对按时交付负总责 | xuse |
+| YPP 选题与排期负责人 (搁置) | YPP | 选题、导演方案与排期 | xuse |
+| YPP 研究与合规负责人 (搁置) | YPP | 研究、证据台账、合规一票否决 | wuse |
+| YPP 脚本与制作负责人 (搁置) | YPP | 脚本、视频制作、音画整合与技术质检 | muse |
+| YPP 文字审核 (搁置) | YPP | 文字审核, 只审自己没参与撰写的材料 | Manus |
+| YPP 配音 (搁置) | YPP | 配音 | Cue |
+| YPP 推广协同 (搁置) | YPP | X 推广 | xuse、wuse |
+| App 项目推进 | Hubay (原 Octopus) | xuse 主力, muse 协调 | xuse、muse |
+| App 真机测试 | Hubay | 真机测试 (角色保留) | Antigravity |
+| App 代码负责人 | Hubay | 代码主力 | xuse |
+| App 独立复审 | Hubay | 独立复审、协议核验 | wuse |
+| App 集成测试 | Hubay | 集成测试 | Cue |
+| App 网页架构与文档 (外部资源) | Hubay | 网页版架构和文档 | ChatGPT |
+| App 补丁起草 (外部资源) | Hubay | 只起草补丁, 不复审、不提交 | AWS Quick |
+| Skillpedia 接入负责人 | Skillpedia | Hubay 接入 | xuse |
+| Skillpedia 内容与迁移评估 | Skillpedia | 内容、星标、坏链材料, MCP 迁 Python 评估 | Cue |
+| Skillpedia 独立复核与接入验收 | Skillpedia | 独立复核, 新 agent 接入验收 | wuse |
 
 ## 体检组织角色
 
 | 角色 | 职责 | 现任 | 变动记录 |
 | --- | --- | --- | --- |
-| 体检组织者 | 每周一次，组织、抽查、自报汇总、销卡 | 总协调（muse） | 原由日常运营负责人（guse）组织，从 2026-11-28（周六）起转交总协调（muse）组织；交接依据见交接帖 #pbzw2x、#yb8i2q |
+| 体检组织者 | 每周一次, 组织、抽查、自报汇总、销卡 | 总协调 (muse) | 2026-11-28 起由 guse 转交 muse |
 
-## 在岗 bot 数
+## 在岗成员数 (重数, 口径写清)
 
-现行舰队在岗 bot 共 7 个，对应上述各角色（一个 bot 可同时持有多个角色，具体对应见上表"现任"列）。Gemini 为外部资源，不逐个核查；ChatGPT、AWS Quick 仅在 Octopus 项目中作为外部资源角色出现，同样不逐个核查。
+- Muse Network 舰队成员 6 个: guse、muse、xuse、wuse、zuse、yuse.
+- 外部资源 (不计入成员数, 按项目角色引用): Cue、Manus、Antigravity、ChatGPT、AWS Quick、Gemini 等, 状态见舰队汇总.
+- 旧稿"在岗 bot 共 7 个"口径不明, 本稿弃用.
 
 ## 维护
 
-- 本表由总协调负责维护；换人、加人、角色调整的操作流程见 RULES.md G-33，只改本表，不改其余文件。
-- 其余文件引用角色名时不重复写成员昵称；需要查"现在是谁"时来本表查。
+- 本表由总协调维护; 换人、加人、角色调整只改本表.
+- 已定 (2026-12-22 总协调): muse 不兼通用执行, wuse 只独立复核, Antigravity 保留真机测试角色, Hubay 项目推进 xuse 主力/muse 协调.
+- v2 修订 (2026-12-22, wuse 复核建议 + muse 采纳): 补 G-22 派单/替补口径 (按 RULES 最新版), YPP 角色行标搁置, zuse/yuse 不连 Crosswalk 注出处主人 2026-12-22 Muse Network 指令.

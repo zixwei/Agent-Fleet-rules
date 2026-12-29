@@ -31,11 +31,12 @@
 - 体检组织者:组织、抽查、自报汇总、销卡.
 - 其余角色:按时交自报卡.
 
-## Octopus
+## Hubay (原 Octopus)
 
-项目负责人:App 项目负责人,由总协调组织.全部写入 GitHub,代码与文档以仓库为准.
+项目推进:App 项目推进,由总协调组织.全部写入 GitHub,代码与文档以仓库为准.
 
-- App 项目负责人:项目负责人.
+- App 项目推进:项目推进.
+- App 真机测试:真机测试.
 - 总协调:总协调、代码(云端浏览器 Quick).
 - App 代码负责人:代码负责人.
 - App 独立复审:独立复审、协议核验.
@@ -46,12 +47,12 @@
 
 ## Skillpedia
 
-与 Octopus 同级.目标:丝滑接入 Octopus,agent 开箱能搜能装能用,一处配置全舰队生效,优先级高于 UI,不另做 UI.验收:Octopus 新 agent 从零接入计时,卡住的步骤即要修的.核心逻辑全 Python,平台层薄壳不放核心逻辑.
+与 Hubay 同级.目标:丝滑接入 Hubay,agent 开箱能搜能装能用,一处配置全舰队生效,优先级高于 UI,不另做 UI.验收:Hubay 新 agent 从零接入计时,卡住的步骤即要修的.核心逻辑全 Python,平台层薄壳不放核心逻辑.
 
 - 总协调:统筹、项目登记、清理合入.
-- Skillpedia 接入负责人:Octopus 接入(搜/装/用,一处配置).
+- Skillpedia 接入负责人:Hubay 接入(搜/装/用,一处配置).
 - Skillpedia 内容与迁移评估:内容、星标、坏链材料,MCP 核心迁 Python 评估.
-- Skillpedia 独立复核与接入验收:独立复核,新 agent 从零接入计时验收.
+- Skillpedia 独立复核与接入验收:独立复核,Hubay 新 agent 从零接入计时验收.
 - 监督:监督,不参与执行.
 
 ## TradingView 推广
